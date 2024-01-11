@@ -1,6 +1,6 @@
 Example for release 1.7.2
 
-1. Make a branch to prepare the release `prepare-x-y-z` from `develop` (`prepare-1-7-2`)
+1. Make a branch from `develop` to prepare the release `prepare-x-y-z` (`prepare-1-7-2`)
     - Set the version number in `pyproject.toml`
     - Set the version number in `EasyReflectometry/__init__.py`
 2. Make a PR for `pre-release` -> `develop`, merge **WITHOUT SQUASH strategy** to preserve all commit info
