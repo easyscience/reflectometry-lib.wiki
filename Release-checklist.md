@@ -22,7 +22,7 @@ Push to `pre-release` or `main` triggers:
 Push to `main` triggers:
 1. The publish pipeline
     - `python-publish.yml`
-    - This produces an artifact and publish it to PyPI
+    - Produce an artifact and publish it to PyPI
 2. The documentation pipeline
    - `documentation-deploy.yml`
    - Produce the sphinx documentation
