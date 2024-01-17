@@ -16,16 +16,17 @@ To release a new version of the code the following should be executed:
 Push to `pre-release` or `main` triggers:
 1. The package pipeline
     - `python-package.yml`
-    - This produces an artifact for each of the specified python versions
-    - This is only used for testing
+    - Produce an artifact for each of the specified python versions
+    - Only used for testing the artifacts for the various python versions
 
-Push to  `main` triggers:
+Push to `main` triggers:
 1. The publish pipeline
     - `python-publish.yml`
     - This produces an artifact and publish it to PyPI
 2. The documentation pipeline
    - `documentation-deploy.yml`
-   - This produces the sphinx documentation and push it to `gh-pages` branch
+   - Produce the sphinx documentation
+   - Push the produced documentation to `gh-pages` branch
 
 
 
