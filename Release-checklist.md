@@ -20,10 +20,11 @@ Push to `pre-release` or `main` triggers:
     - Only used for testing the artifacts for the various python versions
 
 Push to `main` triggers:
-1. The publish pipeline
+1. The build and publish pipeline
     - `python-publish.yml`
-    - Produce an artifact and publish it to PyPI
-2. The documentation pipeline
+    - Produce an artifact 
+    - Publish it to PyPI
+2. The documentation build and deploy pipeline
    - `documentation-deploy.yml`
    - Produce the sphinx documentation
    - Push the produced documentation to `gh-pages` branch
