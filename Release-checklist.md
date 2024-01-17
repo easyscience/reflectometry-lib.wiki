@@ -5,7 +5,9 @@ To release a new version of the code the following should be executed:
     - Set the version number in `EasyReflectometry/__init__.py`
     - Eventual other corrections
 2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
-3. After merge tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
+3. After merge
+    - Make sure the `publish` pipeline was successful
+    - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
 4. Delete `pre-release`
 5. Merge `main` into `develop`
 6. On GitHub create a new release in hand
