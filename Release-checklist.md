@@ -1,4 +1,5 @@
 # Protocol
+To release a new version of the code the following should be executed:
 1. Make a `pre-release` branch from `develop` to prepare the release 
     - Set the version number in `pyproject.toml`
     - Set the version number in `EasyReflectometry/__init__.py`
@@ -10,6 +11,19 @@
 6. On GitHub create a new release in hand
 
 # What happens
-1. Any push to `pre-release` or `master` triggers the `package` pipeline
+Push to `pre-release` or `main` triggers:
+1. The package pipeline
+    - `python-package.yml`
     - This produces an artifact for each of the specified python versions
+    - This is only used for testing
+
+Push to  `main` triggers:
+1. The publish pipeline
+    - `python-publish.yml`
+    - This produces an artifact and publish it to PyPI
+2. The documentation pipeline
+   - `documentation-deploy.yml`
+   - This produces the sphinx documentation and push it to `gh-pages` branch
+
+
 
