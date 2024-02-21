@@ -4,4 +4,7 @@ The documentation is made available to the public using GitHub pages: https://pa
 
 Workflow in repo to build the documentation: `.github\workflows\documentation-build.yml`
 
-Sphinx is used to build documentation.  Sphinx utilizes `docs\conf.py`
+Sphinx is used to build documentation.  
+- Sphinx entry point `index.rst`
+- Sphinx configuration `docs\conf.py`
+- Sphinx documentation https://www.sphinx-doc.org/
