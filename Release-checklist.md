@@ -2,7 +2,6 @@
 To release a new version of the code the following should be executed:
 1. Make a `pre-release` branch from `develop` to prepare the release 
     - Set the version number in `pyproject.toml`
-    - Set the version number in `EasyReflectometry/__init__.py`
 2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
 3. After merge
     - Make sure the `python-publish` pipeline was successful
