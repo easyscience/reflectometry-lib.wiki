@@ -9,7 +9,7 @@ To release a new version of the code the following should be executed.  In the e
 4. On GitHub create a new release in hand
 5. Delete `pre-release`
 6. Merge `main` into `develop`
-7 Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
+7. Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
 
 # What happens
 Push to `pre-release` or `main` triggers:
