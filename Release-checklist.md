@@ -2,10 +2,11 @@
 To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`)):
 1. Make a `pre-release` branch from `develop` to prepare the release 
     - Set the version number in `pyproject.toml` (`1.7.2`)
-2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
+2. Make a PR for `pre-release` -> `main`
+    - merge with **Create a merge commit** strategy to keep all commits
 3. After merge
-    - Make sure the `python-publish` pipeline was successful
     - Tag commit on `main` to be consistent with version number `vx.y.z` (`v1.7.2`)
+    - Make sure the `python-publish` pipeline was successful
 4. On GitHub create a new release in hand
 5. Delete `pre-release`
 6. Merge `main` into `develop`
