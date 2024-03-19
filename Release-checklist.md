@@ -1,14 +1,15 @@
 # Protocol
-To release a new version of the code the following should be executed:
+To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`)):
 1. Make a `pre-release` branch from `develop` to prepare the release 
-    - Set the version number in `pyproject.toml`
+    - Set the version number in `pyproject.toml` (`1.7.2`)
 2. Make a PR for `pre-release` -> `main`, merge with **SQUASH** strategy to form single commit
 3. After merge
     - Make sure the `python-publish` pipeline was successful
-    - Tag commit to be consistent with version number `vx.y.z` (fx. `v1.7.2`)
+    - Tag commit on `main` to be consistent with version number `vx.y.z` (`v1.7.2`)
+4. On GitHub create a new release in hand
 4. Delete `pre-release`
 5. Merge `main` into `develop`
-6. On GitHub create a new release in hand
+6 Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
 
 # What happens
 Push to `pre-release` or `main` triggers:
