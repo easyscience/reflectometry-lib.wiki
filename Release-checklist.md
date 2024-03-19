@@ -7,9 +7,9 @@ To release a new version of the code the following should be executed.  In the e
     - Make sure the `python-publish` pipeline was successful
     - Tag commit on `main` to be consistent with version number `vx.y.z` (`v1.7.2`)
 4. On GitHub create a new release in hand
-4. Delete `pre-release`
-5. Merge `main` into `develop`
-6 Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
+5. Delete `pre-release`
+6. Merge `main` into `develop`
+7 Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
 
 # What happens
 Push to `pre-release` or `main` triggers:
