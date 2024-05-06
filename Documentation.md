@@ -12,7 +12,7 @@ Sphinx is used to build documentation.
 - Sphinx documentation https://www.sphinx-doc.org/
 
 To get the required environment:
-> `pip install -e .[dev, docs]`
+> `pip install -e .[dev,docs]`
 
 Then enter the `docs` folder and execute:
 > `.\make.bat html`
