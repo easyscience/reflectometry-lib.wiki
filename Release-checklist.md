@@ -6,8 +6,13 @@ To release a new version of the code the following should be executed.  In the e
     - merge with **Create a merge commit** strategy to keep all commits
 3. After merge
     - Tag commit on `main` to be consistent with version number `vx.y.z` (`v1.7.2`)
-    - Make sure the `python-publish` pipeline was successful
-4. On GitHub create a new release in hand
+    - Under `Actions` on the GitHub Repo page make sure following pipelines were successfil
+        - `Publish Python Package` (deploys to PyPi)
+        - `Build Documentation and Push to gh-pages Branch` (deploys to Docs page)
+4. Release new version on GitHub
+    - Go to `Releases` on the GitHub Repo
+    - A draft for the new version has been created by `release-drafter` pipeline
+    - Publish release by editing the draft 
 5. Delete `pre-release`
 6. Merge `main` into `develop`
 7. Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
