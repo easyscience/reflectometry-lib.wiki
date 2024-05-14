@@ -23,7 +23,7 @@ Push to `pre-release` or `main` triggers:
     - Produce an artifact for each of the specified python versions
     - Only used for testing the artifacts for the various python versions
 
-Push to `main` triggers:
+Push to `master` triggers:
 1. The build and publish pipeline
     - `python-publish.yml`
     - Produce an artifact 
