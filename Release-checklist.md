@@ -1,12 +1,12 @@
 # Protocol
 To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`)):
 1. Make a `pre-release` branch from `develop` to prepare the release 
-    - Set the version number in `pyproject.toml` (`1.7.2`)
-2. Make a PR for `pre-release` -> `main`
+    - Set the version number in `src/easyreflectometry/__version__.py` (`1.7.2`)
+2. Make a PR for `pre-release` -> `master`
     - merge with **Create a merge commit** strategy to keep all commits
 3. After merge
-    - Tag commit on `main` to be consistent with version number `vx.y.z` (`v1.7.2`)
-    - Under `Actions` on the GitHub Repo page make sure following pipelines were successfil
+    - Tag commit on `master` to be consistent with version number `vx.y.z` (`v1.7.2`)
+    - Under `Actions` on the GitHub Repo page make sure following pipelines were successful
         - `Publish Python Package` (deploys to PyPi)
         - `Build Documentation and Push to gh-pages Branch` (deploys to Docs page)
 4. Release new version on GitHub
@@ -14,8 +14,7 @@ To release a new version of the code the following should be executed.  In the e
     - A draft for the new version has been created by `release-drafter` pipeline
     - Publish release by editing the draft 
 5. Delete `pre-release`
-6. Merge `main` into `develop`
-7. Increase version in `pyproject.toml` on `develop` to a new development cycle (`1.7.3-dev`) 
+6. Merge `master` into `develop`
 
 # What happens
 Push to `pre-release` or `main` triggers:
