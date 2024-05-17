@@ -1,5 +1,5 @@
 # Protocol
-To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`)):
+To release a new version of the code the following should be executed.  In the example it is a minor release (`1.7.2`):
 1. Make a PR for `developemnt` -> `master`
     - merge with **Create a merge commit** strategy to keep all commits
 2. After merge
