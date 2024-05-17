@@ -7,7 +7,7 @@ To release a new version of the code the following should be executed.  In the e
         - You can do change directly on Github page and bypass rules
     - Tag commit on `master` to be consistent with version number `vx.y.z` (`v1.7.2`)
     - Under `Actions` on the GitHub Repo page make sure following pipelines were successful
-        - `Publish Python Package` (Alternatively check new version is deployed on PiPy)
+        - `Publish Python Package` (Alternatively check new version is deployed on PyPI)
         - `Build Documentation and Push to gh-pages Branch` (Alternatively check new docs version is deployed)
 4. Release new version on GitHub
     - Go to `Releases` on the GitHub Repo
