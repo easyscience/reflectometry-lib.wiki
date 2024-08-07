@@ -5,7 +5,7 @@ To release a new version of the code the following should be executed.  In the e
 2. After merge
     - On master make a commit with new version number (`1.7.2`) in
         - `src/easyreflectometry/__version__.py` 
-        - You can do change directly on Github page press (`.`) on the page for the repo
+        - You can do change directly on Github page, press (`.`) on the page for the repo
 3. Tag commit on `master`
     - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
     - Type: Annotated
