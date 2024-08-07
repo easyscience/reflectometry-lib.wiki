@@ -3,7 +3,8 @@ To release a new version of the code the following should be executed.  In the e
 1. Make a PR for `developemnt` -> `master`
     - merge with **Create a merge commit** strategy to keep all commits
 2. After merge
-    - On master make a commit with new version number in `src/easyreflectometry/__version__.py` (`1.7.2`)
+    - On master make a commit with new version number (`1.7.2`) in
+        - `src/easyreflectometry/__version__.py` 
         - You can do change directly on Github page and bypass rules
 3. Tag commit on `master`
     - Name: should be consistent with version number `vx.y.z` (fx. `v1.7.2`)
