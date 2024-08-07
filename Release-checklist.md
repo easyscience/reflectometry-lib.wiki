@@ -13,8 +13,7 @@ To release a new version of the code the following should be executed.  In the e
     - Go to `Releases` on the GitHub Repo
     - A draft for the new version has been created by `release-drafter` pipeline
     - Publish release by editing the draft 
-5. Delete `pre-release`
-6. Merge `master` into `develop`
+5. Merge `master` into `develop`
 
 # What happens
 Push to `master` triggers:
